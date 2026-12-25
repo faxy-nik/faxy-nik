@@ -11,10 +11,9 @@
 
 I'm **faxy-nik**. I share projects on GitHub using HTML, CSS, JavaScript and Python.
 
-```typescript
-const faxy = { github: "faxy-nik", languages: ["HTML", "CSS", "JavaScript", "Python"] };
-```
-
+- **GitHub:** [@faxy-nik](https://github.com/faxy-nik)
+- **Languages:** JavaScript · TypeScript · Python · C · C++ · Java · C# · Rust · Ruby
+  
 ---
 ## ⚡ Tech Stack
 
